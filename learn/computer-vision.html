@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Page Needs
+    ================================================== -->
+    <meta charset="utf-8">
+    <!--[if IE]><meta http-equiv="x-ua-compatible" content="IE=9" /><![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ignite Curiosity - Computer Vision</title>
+    <meta name="description" content="Learn about Computer Vision, a branch of Artificial Intelligence that enables computers to see, identify, and process images and videos in the same way that human vision does.">
+    <meta name="keywords" content="computer vision, ai, artificial intelligence, machine learning, robotics, healthcare, automation">
+    <meta name="author" content="ignitecuriosity.org"> 
+	
+	<!-- ==============================================
+	Favicons
+	=============================================== -->
+	<link rel="shortcut icon" href="../images/favicon.png">
+	<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="../images/apple-touch-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="../images/apple-touch-icon-114x114.png">
+	
+	<!-- ==============================================
+	CSS VENDOR
+	=============================================== -->
+	<link rel="stylesheet" type="text/css" href="../css/vendor/bootstrap.min.css" />
+	<link rel="stylesheet" type="text/css" href="../css/vendor/font-awesome.min.css">
+	<link rel="stylesheet" type="text/css" href="../css/vendor/owl.carousel.min.css">
+	<link rel="stylesheet" type="text/css" href="../css/vendor/owl.theme.default.min.css">
+	<link rel="stylesheet" type="text/css" href="../css/vendor/magnific-popup.css">
+	<link rel="stylesheet" type="text/css" href="../css/vendor/animate.min.css">
+	
+	<!-- ==============================================
+	Custom Stylesheet
+	=============================================== -->
+	<link rel="stylesheet" type="text/css" href="../css/style.css" />
+	
+    <script src="../js/vendor/modernizr.min.js"></script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-139076987-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-139076987-1');
+</script>
+
+</head>
+
+
+<body>
+
+	<!-- LOAD PAGE -->
+	<div class="animationload">
+		<div class="loader"></div>
+	</div>
+	
+	<!-- BACK TO TOP SECTION -->
+	<a href="#0" class="cd-top cd-is-visible cd-fade-out">Top</a>
+
+	<!-- HEADER -->
+    <div class="header header-2">
+
+	    <!-- NAVBAR SECTION -->
+		<div class="navbar-main">
+			<div class="container">
+			    <nav class="navbar navbar-expand-lg">
+			        
+					<!-- Logo -->
+						<a href="../index.html">
+							<div>
+								<div class="navbar-brand">
+									<object data="../images/logo.svg" width="300px"  height="60px" type="image/svg+xml" class="ignitecuriosity_logo">
+									<img src="../images/logo.png" />
+									</object>
+							 </div>
+							 </div>
+						</a>
+
+			        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+			            <span class="navbar-toggler-icon">
+							<svg class="icon-hamburger icon-menu" xmlns="https://www.w3.org/2000/svg" viewBox="0 0 30 30">
+								<title>menu</title>
+								<path d="M2 6h28v6h-28zM2 14h28v6h-28zM2 22h28v6h-28z"></path>
+							</svg>
+						</span>
+			        </button>
+			        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+			            <ul class="navbar-nav ml-auto">
+			                <li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+								ABOUT
+							</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">	
+								<a class="dropdown-item" href="../whatwedo.html">What We Do</a>
+								<!-- <a class="dropdown-item" href="score.html">Curiosity Scores</a> -->
+								<a class="dropdown-item" href="../team.html">Our Team</a>
+							</div>
+							</li>
+							<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="index.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+								LEARN
+							</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+								<a class="dropdown-item" href="orientation.html">Orientation</a>	
+								<a class="dropdown-item" href="../skills/soft.html">Soft Skills</a>
+								<a class="dropdown-item" href="business.html">Business Development</a>
+								<a class="dropdown-item" href="creative.html">Fine Arts & Creativity</a>
+								<a class="dropdown-item" href="finance.html">Wealth & Finance</a>
+								<a class="dropdown-item" href="growth.html">Sales & Growth Hacking</a>
+								<a class="dropdown-item" href="hr.html">Human Resources</a>
+								<a class="dropdown-item" href="programming.html">Computer Science & Programming</a>
+								<a class="dropdown-item" href="computer-vision.html">Computer Vision</a>
+								<a class="dropdown-item" href="publishing.html">Publishing & Storytelling</a>
+								<a class="dropdown-item" href="retail.html">Lifestyle & Retail</a>
+								<a class="dropdown-item" href="ux.html">UX Research & Data Science</a>
+							</div>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+									GET INVOLVED
+								</a>
+								<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">	
+									<a class="dropdown-item" href="https://curiosityhive.org/" target="_blank">Join the Community</a>
+									<a class="dropdown-item" href="../get-involved.html">Volunteer with Us</a>
+									<a class="dropdown-item" href="../coach.html">Become a Coach</a>
+									<a class="dropdown-item" href="../partnerships.html">Create a Partnership</a>
+								</div>
+							</li>
+							<li class="nav-item">
+			                    <a class="nav-link" href="../shop.html" id="navbarDropdown" role="button" aria-haspopup="true" aria-expanded="false">
+						          SHOP
+								</a>
+			                </li>
+			            </ul>
+						 <a href="https://curiosityhive.org/" target="_blank" class="btn btn-secondary no-display-mobile btn-nav ml-auto">JOIN</a> 
+			            <a href="https://outlook.office365.com/owa/calendar/coaching@ignitecuriosity.org/bookings/" class="btn btn-primary btn-nav ml-auto">BOOK A COACH</a>
+			        </div>
+			    </nav>
+			</div>
+		</div> 
+    </div>
+ 
+	<!-- BANNER -->
+	<div class="section banner-page" data-background="../images/1920/learnblock300.jpg">
+		<div class="content-wrap pos-relative">
+			<div class="d-flex justify-content-center bd-highlight mb-3">
+				<div class="title-page">Computer Vision</div>
+			</div>
+			<div class="d-flex justify-content-center bd-highlight mb-3">
+			    <nav aria-label="breadcrumb">
+				  <ol class="breadcrumb ">
+				    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+				    <li class="breadcrumb-item"><a href="index.html">Learn</a></li>
+				    <li class="breadcrumb-item active" aria-current="page">Computer Vision</li>
+				  </ol>
+				</nav>
+		  	</div>
+		</div>
+	</div>
+
+	<!-- CONTENT -->
+	<div class="section">
+		<div class="content-wrap">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-8 col-md-8">
+						<h3 class="color-secondary">Experiential Learning in Computer Vision</h3>
+						<p>For self-learners, this section will take you approximately 40 hours to master before you can join our community. Those who want guidance may <a href="https://thefocushive.com/start/indexsun.html" class="color-primary" target="_blank">purchase a Focus Pass</a>. The areas you need to focus on include training in Microsoft Office 365, our SWARM Intelligence System&trade;, and comprehension of policies used by enterprises.</p>
+						<p>XpressLab gives you the opportunity to read notes, find assignments &amp; tasks, and study our introductory material.  This will give an overview of everything you need to know to start with us.  After completing the initial assignments in XpressLab, you will then want to take your <a href="https://focushive.sharepoint.com/:o:/s/Welcome/EbBSwOFmC0ZCjwFl6Me5yd4Bq0aZJVQONRxCuOoviphAyA?e=8V0lzR" class="color-primary">Curiosity Quiz</a>. By taking the quiz, you will be able to view an Invitation Code to join our community. Once you have joined the community, you will want to pick a <a href="learn/" class="color-primary">Learning Path</a> that you are interested in and continue from there. We also have a <a href="https://www.youtube.com/playlist?list=PLfP3I9c0_T3f_n4p-0u41J3z2v3hIeI4" target="_blank" class="color-primary">Youtube Playlist</a> for you to watch along and learn in that fashion.</p>
+						
+						<div class="spacer-10"></div>
+
+						<h3 class="color-secondary">What is Computer Vision?</h3>
+						<p>Computer Vision is a field of artificial intelligence (AI) that enables computers and systems to derive meaningful information from digital images, videos and other visual inputs — and take actions or make recommendations based on that information. If AI enables computers to think, computer vision enables them to see, observe and understand.</p> 
+
+						<p>Computer vision works by using algorithms to process and understand images. These algorithms can be trained to identify and classify objects, as well as to track them over time. Computer vision is used in a wide variety of applications, including self-driving cars, medical imaging, and robotics.</p>
+
+						<div class="spacer-10"></div>
+
+						<h3 class="color-secondary">Applications of Computer Vision</h3>
+						<ul>
+							<li><strong>Robotics:</strong> Computer vision is used to help robots navigate and interact with their environment. For example, a robot might use computer vision to identify and pick up objects.</li>
+							<li><strong>Healthcare:</strong> Computer vision is used to analyze medical images, such as X-rays and MRIs. This can help doctors to diagnose diseases and to plan treatments.</li>
+							<li><strong>Automation:</strong> Computer vision is used to automate tasks that would otherwise have to be performed by humans. For example, computer vision can be used to inspect products on an assembly line or to sort mail.</li>
+							<li><strong>Machine Learning:</strong> Computer vision is a key part of many machine learning applications. For example, computer vision can be used to train a machine learning model to identify and classify objects in images.</li>
+						</ul>
+
+						<div class="spacer-10"></div>
+
+						<h3 class="color-secondary">More Advanced Topics</h3>
+						<div class="accordion rs-accordion" id="accordionExample">
+							<!-- Item 1 -->
+							<div class="card mb-2">
+								<div class="card-header" id="headingOne">
+									<h4 class="title">
+										<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+											Image Segmentation
+										</button>
+									</h4>
+								</div>
+								<div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordionExample">
+									<div class="card-body">
+										Image segmentation is the process of partitioning a digital image into multiple segments (sets of pixels, also known as super-pixels).
+									</div>
+								</div>
+							</div>
+
+							<!-- Item 2 -->
+							<div class="card mb-2">
+								<div class="card-header" id="headingTwo">
+									<h4 class="title">
+										<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+											Object Detection
+										</button>
+									</h4>
+								</div>
+								<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample">
+									<div class="card-body">
+										Object detection is a computer technology related to computer vision and image processing that deals with detecting instances of semantic objects of a certain class.
+									</div>
+								</div>
+							</div>
+							
+							<!-- Item 3 -->
+							<div class="card mb-2">
+								<div class="card-header" id="headingThree">
+									<h4 class="title">
+										<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+											Facial Recognition
+										</button>
+									</h4>
+								</div>
+								<div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordionExample">
+									<div class="card-body">
+										A facial recognition system is a technology capable of identifying or verifying a person from a digital image or a video frame from a video source.
+									</div>
+								</div>
+							</div>
+
+							<!-- Item 4 -->
+							<div class="card mb-2">
+								<div class="card-header" id="headingFour">
+									<h4 class="title">
+										<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+											3D Computer Vision
+										</button>
+									</h4>
+								</div>
+								<div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-parent="#accordionExample">
+									<div class="card-body">
+										3D computer vision is a field of computer vision that deals with the analysis of 3D scenes.
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-sm-4 col-md-4">
+						<div class="widget-title">
+							Learn More
+						</div>
+						<div class="widget-sidebar">
+							<ul class="list-sidebar">
+								<li><a href="orientation.html">Orientation</a></li>
+								<li><a href="../skills/soft.html">Soft Skills</a></li>
+								<li><a href="business.html">Business Development</a></li>
+								<li><a href="creative.html">Fine Arts & Creativity</a></li>
+								<li><a href="finance.html">Wealth & Finance</a></li>
+								<li><a href="growth.html">Sales & Growth Hacking</a></li>
+								<li><a href="hr.html">Human Resources</a></li>
+								<li><a href="programming.html">Computer Science & Programming</a></li>
+								<li class="active"><a href="computer-vision.html">Computer Vision</a></li>
+								<li><a href="publishing.html">Publishing & Storytelling</a></li>
+								<li><a href="retail.html">Lifestyle & Retail</a></li>
+								<li><a href="ux.html">UX Research & Data Science</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- FOOTER SECTION -->
+	<div class="footer" data-background="../images/1920/bg-map-dot.jpg">
+		<div class="content-wrap">
+			<div class="container">
+				
+				<div class="row">
+					<div class="col-sm-3 col-md-3">
+						<div class="footer-item">
+							<object data="../images/logo.svg" width="100%"  height="60px" type="image/svg+xml" class="ignitecuriosity_logo">
+								<img src="../images/logo.png" />
+								</object>
+						<div class="spacer-30"></div>
+						<p>Ignite Curiosity is a learning community with a focus to make STEAM cool for students of all ages. We share passion, excitement, and a love for learning with our international community.</p>
+					</div>
+				</div>
+
+				<div class="col-sm-3 col-md-3">
+					<div class="footer-item">
+						<div class="footer-title">
+							WHO WE ARE
+						</div>
+						
+						<div class="row">
+							<div class="col-sm-6 col-md-6">
+								<ul class="list">
+									<li><a href="../about.html" title="About us">About us</a></li>
+									<li><a href="https://curiosityhive.org/" target="_blank" title="Community">Join the Community</a></li>
+									<li><a href="../testimonials.html" title="Testimonials">Testimonials</a></li>
+									<li><a class="nav-link" target="_blank" href="https://app.powerbi.com/view?r=eyJrIjoiYmQ1ODZjYmUtMTAyMC00Mzk5LThkZmYtMzc4M2I4MWQzY2U2IiwidCI6IjJmZWJlOTBkLTg3MmUtNGUzMS1iMWVlLTc4OThhYWMwMTU5YyJ9">See Usage</a></li>
+									<li><a href="../faqs.html" title="FAQs">FAQs</a></li>
+								</ul>
+							</div>
+							<div class="col-sm-6 col-md-6">
+								<ul class="list">
+									<li><a href="../team.html" title="Our Team">Our Team</a></li>
+									<li><a href="#" title="Events">Events</a></li>
+									<li><a href="../contact.html" title="Contact Us">Contact Us</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-sm-3 col-md-3">
+					<div class="footer-item">
+						<div class="footer-title">
+							WHERE WE WORK
+						</div>
+						<ul class="list-info">
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-map-marker"></span>
+								</div>
+								<div class="info-text">125 Frederick St<br> Marietta OH 45750</div> </li>
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-phone"></span>
+								</div>
+								<div class="info-text">929-229-2917</div>
+							</li>
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-envelope"></span>
+								</div>
+								<div class="info-text">info@ignitecuriosity.org</div>
+							</li>
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-clock-o"></span>
+								</div>
+								<div class="info-text">Mon - Sat 09:00 - 17:00</div>
+							</li>
+						</ul>
+
+					</div>
+				</div>
+				
+				<div class="col-sm-3 col-md-3">
+					<div class="footer-item">
+						<div class="footer-title">
+							POWERED BY
+						</div>
+						<a href="https://taolearning.org" target="_blank">
+							<div>
+								<div class="navbar-brand">
+									<object data="../images/logo_tli_dark.svg"  width="100%" height="50px" type="image/svg+xml" class="ignitecuriosity_logo">
+									<img src="../images/logo_white350.png" />
+									</object>
+							 </div>
+							 </div>
+						</a>
+							<p>Tao Learning is a Non Profit Organization designed to advance education in a P-20+ Initiative.</p>
+							
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="fcopy">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-12 col-md-12">
+						<p class="ftex">Copyright 2024 &copy; <span class="color-primary">Ignite Curiosity</span>. Designed by <span class="color-primary"><a href="https://taofruit.com">Tao Fruit</a>.</span></p> 
+					</div>
+				</div>
+			</div>
+		</div>
+		
+	</div>
+	
+	<!-- JS VENDOR -->
+	<script src="../js/vendor/jquery.min.js"></script>
+	<script src="../js/vendor/bootstrap.min.js"></script>
+	<script src="../js/vendor/owl.carousel.js"></script>
+	<script src="../js/vendor/jquery.magnific-popup.min.js"></script>
+
+	<!-- SENDMAIL -->
+	<script src="../js/vendor/validator.min.js"></script>
+	<script src="../js/vendor/form-scripts.js"></script>
+	
+	<!-- MAIN JS -->
+	<script src="../js/script.js"></script>
+
+		
+</body>
+</html>
