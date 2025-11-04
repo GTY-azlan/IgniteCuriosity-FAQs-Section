@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Basic Page Needs
+    ================================================== -->
+    <meta charset="utf-8">
+    <!--[if IE]><meta http-equiv="x-ua-compatible" content="IE=9" /><![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quantum Computing - Ignite Curiosity</title>
+    <meta name="description" content="Learn about Quantum Computing, its principles, applications, and future prospects.">
+    <meta name="keywords" content="quantum computing, quantum mechanics, qubits, superposition, entanglement, quantum algorithms">
+    <meta name="author" content="ignitecuriosity.org"> 
+	
+	<!-- ==============================================
+	Favicons
+	=============================================== -->
+	<link rel="shortcut icon" href="../images/favicon.png">
+	<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="../images/apple-touch-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="../images/apple-touch-icon-114x114.png">
+	
+	<!-- ==============================================
+	CSS VENDOR
+	=============================================== -->
+	<link rel="stylesheet" type="text/css" href="../css/vendor/bootstrap.min.css" />
+	<link rel="stylesheet" type="text/css" href="../fonts/awesome/css/all.min.css">
+	<link rel="stylesheet" type="text/css" href="../css/vendor/owl.carousel.min.css">
+	<link rel="stylesheet" type="text/css" href="../css/vendor/owl.theme.default.min.css">
+	<link rel="stylesheet" type="text/css" href="../css/vendor/magnific-popup.css">
+	<link rel="stylesheet" type="text/css" href="../css/vendor/animate.min.css">
+	
+	<!-- ==============================================
+	Custom Stylesheet
+	=============================================== -->
+	<link rel="stylesheet" type="text/css" href="../css/style.css" />
+	
+    <script src="../js/vendor/modernizr.min.js"></script>
+
+	<base href="../">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-139076987-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-139076987-1');
+</script>
+
+</head>
+
+
+<body>
+
+	<!-- LOAD PAGE -->
+	<div class="animationload">
+		<div class="loader"></div>
+	</div>
+	
+	<!-- BACK TO TOP SECTION -->
+	<a href="#0" class="cd-top cd-is-visible cd-fade-out">Top</a>
+
+	<!-- HEADER -->
+    <div class="header header-2">
+
+	    <!-- NAVBAR SECTION -->
+		<div class="navbar-main">
+			<div class="container">
+			    <nav class="navbar navbar-expand-lg">
+			        
+					<!-- Logo -->
+						<a href="index.html">
+							<div>
+								<div class="navbar-brand">
+									<object data="images/logo.svg" width="300px"  height="60px" type="image/svg+xml" class="ignitecuriosity_logo">
+									<img src="images/logo.png" />
+									</object>
+							 </div>
+							 </div>
+						</a>
+
+			        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+			            <span class="navbar-toggler-icon">
+							<svg class="icon-hamburger icon-menu" xmlns="https://www.w3.org/2000/svg" viewBox="0 0 30 30">
+								<title>menu</title>
+								<path d="M2 6h28v6h-28zM2 14h28v6h-28zM2 22h28v6h-28z"></path>
+							</svg>
+						</span>
+			        </button>
+			        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+			            <ul class="navbar-nav ml-auto">
+			                <li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+								ABOUT
+							</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">	
+								<a class="dropdown-item" href="whatwedo.html">What We Do</a>
+								<!-- <a class="dropdown-item" href="score.html">Curiosity Scores</a> -->
+								<a class="dropdown-item" href="team.html">Our Team</a>
+							</div>
+							</li>
+							<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="learn/" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+								LEARN
+							</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+								<a class="dropdown-item" href="learn/orientation.html">Orientation</a>	
+								<a class="dropdown-item" href="skills/soft.html">Soft Skills</a>
+								<a class="dropdown-item" href="learn/business.html">Business Development</a>
+								<a class="dropdown-item" href="learn/creative.html">Fine Arts & Creativity</a>
+								<a class="dropdown-item" href="learn/finance.html">Wealth &amp; Finance</a>
+								<a class="dropdown-item" href="learn/growth.html">Sales &amp; Growth Hacking</a>
+								<a class="dropdown-item" href="learn/hr.html">Human Resources</a>
+								<a class="dropdown-item" href="learn/programming.html">Computer Science &amp; Programming</a>
+								<a class="dropdown-item" href="learn/computer-vision.html">Computer Vision</a>
+								<a class="dropdown-item" href="learn/quantum-computing.html">Quantum Computing</a>
+								<a class="dropdown-item" href="learn/publishing.html">Publishing &amp; Storytelling</a>
+								<a class="dropdown-item" href="learn/retail.html">Lifestyle &amp; Retail</a>
+								<a class="dropdown-item" href="learn/ux.html">UX Research &amp; Data Science</a>
+							</div>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+									GET INVOLVED
+								</a>
+								<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">	
+									<a class="dropdown-item" href="https://curiosityhive.org/" target="_blank">Join the Community</a>
+									<a class="dropdown-item" href="get-involved.html">Volunteer with Us</a>
+									<a class="dropdown-item" href="coach.html">Become a Coach</a>
+									<a class="dropdown-item" href="partnerships.html">Create a Partnership</a>
+								</div>
+							</li>
+							<li class="nav-item">
+			                    <a class="nav-link" href="shop.html" id="navbarDropdown" role="button" aria-haspopup="true" aria-expanded="false">
+						          SHOP
+								</a>
+			                </li>
+			            </ul>
+						 <a href="https://curiosityhive.org/" target="_blank" class="btn btn-secondary no-display-mobile btn-nav ml-auto">JOIN</a> 
+			            <a href="https://outlook.office365.com/owa/calendar/coaching@ignitecuriosity.org/bookings/" class="btn btn-primary btn-nav ml-auto">BOOK A COACH</a>
+			        </div>
+			    </nav>
+			</div>
+		</div> 
+    </div>
+ 
+	<!-- BANNER -->
+	<div class="section banner-page top100" data-background="img/corporate/Events-Details.jpg">
+		<div class="content-wrap-20 pos-relative">
+			<div class="d-flex justify-content-center bd-highlight mb-3">
+				<div class="title-page">Quantum Computing</div>
+			</div>
+			<div class="d-flex justify-content-center bd-highlight mb-3">
+			    <nav aria-label="breadcrumb">
+				  <ol class="breadcrumb ">
+				    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+					<li class="breadcrumb-item"><a href="/learn">Learn</a></li>
+				    <li class="breadcrumb-item active" aria-current="page">Quantum Computing</li>
+				  </ol>
+				</nav>
+		  	</div>
+		</div>
+	</div>
+
+	<!-- HOW TO HELP US -->
+	<div class="section">
+		<div class="content-wrap-20">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-8 col-md-8">
+						<h2 class="section-heading">
+							The Dawn of a New Computing Era
+						</h2>
+						<p>Quantum computing represents a revolutionary leap in computation, harnessing the bizarre principles of quantum mechanics to solve problems currently intractable for even the most powerful classical computers. Unlike classical computers that store information in bits (0s and 1s), quantum computers use quantum bits, or qubits. These qubits can exist in a superposition of both 0 and 1 simultaneously, and can be entangled with other qubits, meaning their fates are intertwined, regardless of the distance separating them. This allows quantum computers to explore a vast number of possibilities at once, offering exponential speedups for specific types of problems.</p>
+
+						<div class="spacer-10"></div>
+						<div class="embed-responsive embed-responsive-16by9">
+							<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/JhHMJCUmq28" allowfullscreen></iframe>
+						</div>
+						<div class="spacer-10"></div>
+
+						<h3 class="color-secondary">Core Principles of Quantum Mechanics</h3>
+						<p>At the heart of quantum computing are the counter-intuitive principles of quantum mechanics. Understanding these concepts is key to grasping the power and potential of this new technology.</p>
+						
+						<dl class="hiw">
+							<dt><span class="fas fa-adjust fa-2x"></span></dt>
+							<dd><div class="no">01</div><h3>Superposition</h3>
+							<p>In classical computing, a bit is either a 0 or a 1. A qubit, however, can be in a state of superposition, meaning it is a combination of both 0 and 1 at the same time. Think of a spinning coin before it lands – it's neither heads nor tails, but a blend of both possibilities. This ability to exist in multiple states at once allows quantum computers to process a massive amount of information simultaneously.</p>
+							</dd>
+							<dt><span class="fas fa-link fa-2x"></span></dt>
+							<dd><div class="no">02</div><h3>Entanglement</h3>
+							<p>Entanglement is one of the most bewildering aspects of quantum mechanics. When two qubits are entangled, they become linked in such a way that their fates are intertwined. If you measure the state of one qubit, you instantly know the state of the other, no matter how far apart they are. Einstein famously called this "spooky action at a distance." Entanglement is a crucial resource in quantum computing, enabling powerful algorithms and secure communication.</p>
+							</dd>
+							<dt><span class="fas fa-wave-square fa-2x"></span></dt>
+							<dd><div class="no">03</div><h3>Interference</h3>
+							<p>Quantum interference is another key principle that quantum computers exploit. Just like waves can interfere with each other, either constructively (amplifying each other) or destructively (canceling each other out), the quantum states of qubits can also interfere. Quantum algorithms are designed to choreograph this interference, amplifying the probability of finding the correct answer while canceling out the incorrect ones.</p>
+							</dd>
+						</dl>
+
+						<div class="spacer-10"></div>
+						<h3 class="color-secondary">Potential Applications of Quantum Computing</h3>
+						<div class="row">
+							<div class="col-sm-6 col-md-6">
+								<h4 class="sub-heading">Drug Discovery and Materials Science</h4>
+								<p>Simulating molecules and materials at the quantum level is incredibly difficult for classical computers. Quantum computers could revolutionize this field, enabling the design of new drugs, catalysts, and materials with unprecedented accuracy.</p>
+							</div>
+							<div class="col-sm-6 col-md-6">
+								<h4 class="sub-heading">Financial Modeling</h4>
+								<p>Quantum computers could be used to create more accurate financial models, leading to better investment strategies and risk management. They could also be used to optimize complex financial systems, such as trading and settlement.</p>
+							</div>
+							<div class="col-sm-6 col-md-6">
+								<h4 class="sub-heading">Cryptography</h4>
+								<p>One of the most well-known applications of quantum computing is breaking modern encryption. Shor's algorithm, a quantum algorithm for factoring large numbers, could be used to break the RSA encryption that is widely used to secure online communications. However, quantum computing also offers new, more secure forms of encryption, such as quantum key distribution (QKD).</p>
+							</div>
+							<div class="col-sm-6 col-md-6">
+								<h4 class="sub-heading">Artificial Intelligence</h4>
+								<p>Quantum computing has the potential to enhance machine learning and artificial intelligence. Quantum machine learning algorithms could be used to train more powerful models, leading to breakthroughs in areas such as image recognition, natural language processing, and drug discovery.</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-sm-4 col-md-4">
+						<div class="widget widget-text">
+							<div class="widget-title">
+								<h4>Frequently Asked Questions</h4>
+							</div>
+							<div class="accordion rs-accordion" id="accordionExample">
+								<!-- Item 1 -->
+								<div class="card mb-2">
+									<div class="card-header" id="headingOne">
+										<h4 class="title">
+											<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+												What is quantum computing?
+											</button>
+										</h4>
+									</div>
+									<div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordionExample">
+										<div class="card-body">
+											Quantum computing is a revolutionary type of computing that uses the principles of quantum mechanics to process information. Unlike classical computers that use bits to represent information as either a 0 or a 1, quantum computers use qubits, which can represent information as a 0, a 1, or both at the same time.
+										</div>
+									</div>
+								</div>
+
+								<!-- Item 2 -->
+								<div class="card mb-2">
+									<div class="card-header" id="headingTwo">
+										<h4 class="title">
+											<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+												How is quantum computing different from classical computing?
+											</button>
+										</h4>
+									</div>
+									<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample">
+										<div class="card-body">
+											The main difference between quantum and classical computing lies in how they store and process information. Classical computers use bits, which are always in a state of either 0 or 1. Quantum computers use qubits, which can be in a superposition of both 0 and 1 simultaneously. This allows quantum computers to perform certain calculations much faster than classical computers.
+										</div>
+									</div>
+								</div>
+								
+								<!-- Item 3 -->
+								<div class="card mb-2">
+									<div class="card-header" id="headingThree">
+										<h4 class="title">
+											<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+												What are the potential applications of quantum computing?
+											</button>
+										</h4>
+									</div>
+									<div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordionExample">
+										<div class="card-body">
+											Quantum computing has the potential to revolutionize many industries. Some potential applications include:
+											<ul>
+												<li><strong>Drug discovery and development:</strong> Simulating molecules and their interactions to design new drugs and materials.</li>
+												<li><strong>Financial modeling:</strong> Creating more accurate financial models for investment strategies and risk management.</li>
+												<li><strong>Cryptography:</strong> Breaking current encryption methods and developing new, more secure ones.</li>
+												<li><strong>Artificial intelligence:</strong> Enhancing machine learning algorithms for more powerful AI.</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="widget text">
+							<div class="widget-title">
+								<h4>Further Reading</h4>
+							</div>
+							<ul>
+								<li><a href="https://quantum-computing.ibm.com/" target="_blank">IBM Quantum Experience</a></li>
+								<li><a href="https://www.microsoft.com/en-us/quantum" target="_blank">Microsoft Quantum</a></li>
+								<li><a href="https://ai.google/research/teams/quantum-ai/" target="_blank">Google AI Quantum</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<!-- CTA -->
+	<div class="section cta">
+		<div class="content-wrap-20">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-12 col-md-12">
+						<div class="cta-1">
+			              	<div class="body-text">
+			                	<h3>Participate with us to shape the education of the future.</h3>
+			              	</div>
+			              	<div class="body-action">
+			                	<a href="get-involved.html" class="btn btn-secondary">GET INVOLVED</a>
+			              	</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- FOOTER SECTION -->
+	<div class="footer" data-background="images/1920/bg-map-dot.jpg">
+		<div class="content-wrap">
+			<div class="container">
+				
+				<div class="row">
+					<div class="col-sm-3 col-md-3">
+						<div class="footer-item">
+							<object data="images/logo.svg" width="100%"  height="60px" type="image/svg+xml" class="ignitecuriosity_logo">
+								<img src="images/logo.png" />
+								</object>
+						<div class="spacer-30"></div>
+						<p>Ignite Curiosity is a learning community with a focus to make STEAM cool for students of all ages. We share passion, excitement, and a love for learning with our international community.</p>
+					</div>
+				</div>
+
+				<div class="col-sm-3 col-md-3">
+					<div class="footer-item">
+						<div class="footer-title">
+							WHO WE ARE
+						</div>
+						
+						<div class="row">
+							<div class="col-sm-6 col-md-6">
+								<ul class="list">
+									<li><a href="about.html" title="About us">About us</a></li>
+									<li><a href="https://curiosityhive.org/" target="_blank" title="Community">Join the Community</a></li>
+									<li><a href="testimonials.html" title="Testimonials">Testimonials</a></li>
+									<li><a class="nav-link" target="_blank" href="https://app.powerbi.com/view?r=eyJrIjoiYmQ1ODZjYmUtMTAyMC00Mzk5LThkZmYtMzc4M2I4MWQzY2U2IiwidCI6IjJmZWJlOTBkLTg3MmUtNGUzMS1iMWVlLTc4OThhYWMwMTU5YyJ9">See Usage</a></li>
+									<li><a href="../faqs.html" title="FAQs">FAQs</a></li>
+								</ul>
+							</div>
+							<div class="col-sm-6 col-md-6">
+								<ul class="list">
+									<li><a href="team.html" title="Our Team">Our Team</a></li>
+									<li><a href="#" title="Events">Events</a></li>
+									<li><a href="contact.html" title="Contact Us">Contact Us</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-sm-3 col-md-3">
+					<div class="footer-item">
+						<div class="footer-title">
+							WHERE WE WORK
+						</div>
+						<ul class="list-info">
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-map-marker"></span>
+								</div>
+								<div class="info-text">125 Frederick St<br> Marietta OH 45750</div> </li>
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-phone"></span>
+								</div>
+								<div class="info-text">929-229-2917</div>
+							</li>
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-envelope"></span>
+								</div>
+								<div class="info-text">info@ignitecuriosity.org</div>
+							</li>
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-clock-o"></span>
+								</div>
+								<div class="info-text">Mon - Sat 09:00 - 17:00</div>
+							</li>
+						</ul>
+
+					</div>
+				</div>
+				
+				<div class="col-sm-3 col-md-3">
+					<div class="footer-item">
+						<div class="footer-title">
+							POWERED BY
+						</div>
+						<a href="https://taolearning.org" target="_blank">
+							<div>
+								<div class="navbar-brand">
+									<object data="images/logo_tli_dark.svg"  width="100%" height="50px" type="image/svg+xml" class="ignitecuriosity_logo">
+									<img src="images/logo_white350.png" />
+									</object>
+							 </div>
+							 </div>
+						</a>
+							<p>Tao Learning is a Non Profit Organization designed to advance education in a P-20+ Initiative.</p>
+							
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="fcopy">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-12 col-md-12">
+						<p class="ftex">Copyright 2024 &copy; <span class="color-primary">Ignite Curiosity</span>. Designed by <span class="color-primary"><a href="https://taofruit.com">Tao Fruit</a>.</span></p> 
+					</div>
+				</div>
+			</div>
+		</div>
+		
+	</div>
+	
+	<!-- JS VENDOR -->
+	<script src="../js/vendor/jquery.min.js"></script>
+	<script src="../js/vendor/bootstrap.min.js"></script>
+	<script src="../js/vendor/owl.carousel.js"></script>
+	<script src="../js/vendor/jquery.magnific-popup.min.js"></script>
+
+	<!-- SENDMAIL -->
+	<script src="../js/vendor/validator.min.js"></script>
+	<script src="../js/vendor/form-scripts.js"></script>
+	
+	<!-- MAIN JS -->
+	<script src="../js/script.js"></script>
+
+		
+</body>
+</html>

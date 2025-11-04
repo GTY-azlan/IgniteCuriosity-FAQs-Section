@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Basic Page Needs
+    ================================================== -->
+    <meta charset="utf-8">
+    <!--[if IE]><meta http-equiv="x-ua-compatible" content="IE=9" /><![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Computer Vision - Ignite Curiosity</title>
+    <meta name="description" content="Learn about Computer Vision, how AI understands images, its applications, tools, and project ideas.">
+    <meta name="keywords" content="computer vision, ai, self-driving cars, ocr, security, face recognition, python, opencv, pytorch">
+    <meta name="author" content="ignitecuriosity.org"> 
+	
+	<!-- ==============================================
+	Favicons
+	=============================================== -->
+	<link rel="shortcut icon" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png">
+	
+	<!-- ==============================================
+	CSS VENDOR
+	=============================================== -->
+	<link rel="stylesheet" type="text/css" href="css/vendor/bootstrap.min.css" />
+	<link rel="stylesheet" type="text/css" href="fonts/awesome/css/all.min.css">
+	<link rel="stylesheet" type="text/css" href="css/vendor/owl.carousel.min.css">
+	<link rel="stylesheet" type="text/css" href="css/vendor/owl.theme.default.min.css">
+	<link rel="stylesheet" type="text/css" href="css/vendor/magnific-popup.css">
+	<link rel="stylesheet" type="text/css" href="css/vendor/animate.min.css">
+	
+	<!-- ==============================================
+	Custom Stylesheet
+	=============================================== -->
+	<link rel="stylesheet" type="text/css" href="css/style.css" />
+	
+    <script src="js/vendor/modernizr.min.js"></script>
+
+	<base href="../">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-139076987-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-139076987-1');
+</script>
+
+</head>
+
+
+<body>
+
+	<!-- LOAD PAGE -->
+	<div class="animationload">
+		<div class="loader"></div>
+	</div>
+	
+	<!-- BACK TO TOP SECTION -->
+	<a href="#0" class="cd-top cd-is-visible cd-fade-out">Top</a>
+
+	<!-- HEADER -->
+    <div class="header header-2">
+
+	    <!-- NAVBAR SECTION -->
+		<div class="navbar-main">
+			<div class="container">
+			    <nav class="navbar navbar-expand-lg">
+			        
+					<!-- Logo -->
+						<a href="index.html">
+							<div>
+								<div class="navbar-brand">
+									<object data="images/logo.svg" width="300px"  height="60px" type="image/svg+xml" class="ignitecuriosity_logo">
+									<img src="images/logo.png" />
+									</object>
+							 </div>
+							 </div>
+						</a>
+
+			        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+			            <span class="navbar-toggler-icon">
+							<svg class="icon-hamburger icon-menu" xmlns="https://www.w3.org/2000/svg" viewBox="0 0 30 30">
+								<title>menu</title>
+								<path d="M2 6h28v6h-28zM2 14h28v6h-28zM2 22h28v6h-28z"></path>
+							</svg>
+						</span>
+			        </button>
+			        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+			            <ul class="navbar-nav ml-auto">
+			                <li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+								ABOUT
+							</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">	
+								<a class="dropdown-item" href="whatwedo.html">What We Do</a>
+								<!-- <a class="dropdown-item" href="score.html">Curiosity Scores</a> -->
+								<a class="dropdown-item" href="team.html">Our Team</a>
+							</div>
+							</li>
+							<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="learn/" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+								LEARN
+							</a>
+							<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+								<a class="dropdown-item" href="learn/orientation.html">Orientation</a>	
+								<a class="dropdown-item" href="skills/soft.html">Soft Skills</a>
+								<a class="dropdown-item" href="learn/business.html">Business Development</a>
+								<a class="dropdown-item" href="learn/creative.html">Fine Arts & Creativity</a>
+								<a class="dropdown-item" href="learn/finance.html">Wealth &amp; Finance</a>
+								<a class="dropdown-item" href="learn/growth.html">Sales &amp; Growth Hacking</a>
+								<a class="dropdown-item" href="learn/hr.html">Human Resources</a>
+								<a class="dropdown-item" href="learn/programming.html">Computer Science &amp; Programming</a>
+								<a class="dropdown-item" href="learn/computer-vision.html">Computer Vision</a>
+								<a class="dropdown-item" href="learn/quantum-computing.html">Quantum Computing</a>
+								<a class="dropdown-item" href="learn/publishing.html">Publishing &amp; Storytelling</a>
+								<a class="dropdown-item" href="learn/retail.html">Lifestyle &amp; Retail</a>
+								<a class="dropdown-item" href="learn/ux.html">UX Research &amp; Data Science</a>
+							</div>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+									GET INVOLVED
+								</a>
+								<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">	
+									<a class="dropdown-item" href="https://curiosityhive.org/" target="_blank">Join the Community</a>
+									<a class="dropdown-item" href="get-involved.html">Volunteer with Us</a>
+									<a class="dropdown-item" href="coach.html">Become a Coach</a>
+									<a class="dropdown-item" href="partnerships.html">Create a Partnership</a>
+								</div>
+							</li>
+							<li class="nav-item">
+			                    <a class="nav-link" href="shop.html" id="navbarDropdown" role="button" aria-haspopup="true" aria-expanded="false">
+						          SHOP
+								</a>
+			                </li>
+			            </ul>
+						 <a href="https://curiosityhive.org/" target="_blank" class="btn btn-secondary no-display-mobile btn-nav ml-auto">JOIN</a> 
+			            <a href="https://outlook.office365.com/owa/calendar/coaching@ignitecuriosity.org/bookings/" class="btn btn-primary btn-nav ml-auto">BOOK A COACH</a>
+			        </div>
+			    </nav>
+			</div>
+		</div> 
+    </div>
+ 
+	<!-- BANNER -->
+	<div class="section banner-page top100" data-background="img/corporate/Events-Details.jpg">
+		<div class="content-wrap-20 pos-relative">
+			<div class="d-flex justify-content-center bd-highlight mb-3">
+				<div class="title-page">Computer Vision</div>
+			</div>
+			<div class="d-flex justify-content-center bd-highlight mb-3">
+			    <nav aria-label="breadcrumb">
+				  <ol class="breadcrumb ">
+				    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+					<li class="breadcrumb-item"><a href="/learn">Learn</a></li>
+				    <li class="breadcrumb-item active" aria-current="page">Computer Vision</li>
+				  </ol>
+				</nav>
+		  	</div>
+		</div>
+	</div>
+
+	<!-- HOW TO HELP US -->
+	<div class="section">
+		<div class="content-wrap-20">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-8 col-md-8">
+						<h2 class="section-heading">
+							How AI Understands Images
+						</h2>
+						<p>Computer vision is a field of artificial intelligence (AI) that enables computers and systems to derive meaningful information from digital images, videos and other visual inputs — and take actions or make recommendations based on that information. If AI enables computers to think, computer vision enables them to see, observe and understand. Computer vision works by using algorithms to identify and classify objects, people, and even emotions in images. This process is similar to how humans see and make sense of the world around them. By analyzing pixels and patterns, AI can learn to recognize objects and scenes with incredible accuracy.</p>
+
+						<div class="spacer-10"></div>
+						<div class="embed-responsive embed-responsive-16by9">
+							<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/v5a_b0w25j4" allowfullscreen></iframe>
+						</div>
+						<div class="spacer-10"></div>
+						<h3 class="color-secondary">How AI Models Understand Images</h3>
+						<p>For humans, recognizing objects in an image is an intuitive process. However, for a computer, an image is just a grid of numbers (pixels), where each number represents the intensity of a color channel (e.g., red, green, and blue). The challenge for AI is to bridge the gap between this low-level numerical representation and high-level semantic concepts like "cat," "dog," or "car."</p>
+						<p>AI models, particularly deep learning models like Convolutional Neural Networks (CNNs), achieve this by learning a hierarchy of features. At the lowest level, the model learns to recognize simple patterns like edges, corners, and color gradients. As the information progresses through the network, these simple features are combined to form more complex patterns, such as textures (e.g., fur, fabric), shapes (e.g., circles, squares), and object parts (e.g., eyes, wheels). Finally, at the highest level, the model combines these object parts to recognize complete objects.</p>
+
+						<h4 class="sub-heading">The Architecture of a Convolutional Neural Network (CNN)</h4>
+						<p>CNNs are the cornerstone of modern computer vision. Their architecture is inspired by the hierarchical structure of the human visual cortex and is designed to process grid-like data such as images. A typical CNN consists of several types of layers, each with a specific purpose:</p>
+						<dl class="hiw">
+							<dt><span class="fas fa-layer-group fa-2x"></span></dt>
+							<dd><div class="no">01</div><h3>Convolutional Layers</h3>
+							<p>The core building block of a CNN is the convolutional layer. This layer applies a set of learnable filters (also known as kernels) to the input image. Each filter is a small matrix of weights that slides over the image, computing the dot product between the filter and the input pixels at each position. This operation, called a convolution, produces a feature map that highlights specific features in the image. For example, one filter might be tuned to detect horizontal edges, while another might detect green patches.</p>
+							<p>Key concepts in convolutional layers include:</p>
+							<ul>
+								<li><strong>Activation Functions:</strong> After the convolution, an activation function like ReLU (Rectified Linear Unit) is applied to introduce non-linearity into the model. This allows the network to learn more complex patterns.</li>
+								<li><strong>Stride:</strong> The stride determines how many pixels the filter moves at each step. A larger stride results in a smaller feature map.</li>
+								<li><strong>Padding:</strong> Padding involves adding extra pixels (usually zeros) around the border of the image. This allows the filter to process the edges of the image more effectively.</li>
+							</ul>
+							</dd>
+							<dt><span class="fas fa-compress-arrows-alt fa-2x"></span></dt>
+							<dd><div class="no">02</div><h3>Pooling Layers</h3>
+							<p>Pooling layers are used to downsample the feature maps, reducing their spatial dimensions while retaining the most important information. This helps to make the model more computationally efficient and to control overfitting. It also provides a degree of translation invariance, meaning the model can recognize an object even if its position in the image changes slightly.</p>
+							<p>The most common type of pooling is <strong>max pooling</strong>, which takes the maximum value from a small neighborhood of pixels in the feature map. Other types of pooling include average pooling and L2-norm pooling.</p>
+							</dd>
+							<dt><span class="fas fa-cogs fa-2x"></span></dt>
+							<dd><div class="no">03</div><h3>Fully Connected Layers</h3>
+							<p>After several convolutional and pooling layers, the high-level features are flattened into a one-dimensional vector and fed into a series of fully connected layers. In a fully connected layer, every neuron is connected to every neuron in the previous layer. These layers are responsible for making the final classification decision. For example, a fully connected layer might take the features representing "pointy ears," "whiskers," and "furry texture" and conclude that the image contains a "cat."</p>
+							</dd>
+						</dl>
+					</div>
+
+					<div class="col-sm-4 col-md-4">
+						<div class="widget widget-text">
+							<div class="widget-title">
+								<h4>Frequently Asked Questions</h4>
+							</div>
+							<div class="accordion rs-accordion" id="accordionExample">
+								<!-- Item 1 -->
+								<div class="card mb-2">
+									<div class="card-header" id="headingOne">
+										<h4 class="title">
+											<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+												What is computer vision?
+											</button>
+										</h4>
+									</div>
+									<div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordionExample">
+										<div class="card-body">
+											Computer vision is a field of artificial intelligence (AI) that enables computers and systems to derive meaningful information from digital images, videos and other visual inputs — and take actions or make recommendations based on that information.
+										</div>
+									</div>
+								</div>
+
+								<!-- Item 2 -->
+								<div class="card mb-2">
+									<div class="card-header" id="headingTwo">
+										<h4 class="title">
+											<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+												How does computer vision work?
+											</button>
+										</h4>
+									</div>
+									<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample">
+										<div class="card-body">
+											Computer vision works by using algorithms to identify and classify objects, people, and even emotions in images. This process is similar to how humans see and make sense of the world around them. By analyzing pixels and patterns, AI can learn to recognize objects and scenes with incredible accuracy.
+										</div>
+									</div>
+								</div>
+								
+								<!-- Item 3 -->
+								<div class="card mb-2">
+									<div class="card-header" id="headingThree">
+										<h4 class="title">
+											<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+												What are some applications of computer vision?
+											</button>
+										</h4>
+									</div>
+									<div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordionExample">
+										<div class="card-body">
+											Some applications of computer vision include:
+											<ul>
+												<li>Self-driving cars</li>
+												<li>Facial recognition</li>
+												<li>Medical imaging analysis</li>
+												<li>Object detection and tracking</li>
+												<li>Augmented reality</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="widget text">
+							<div class="widget-title">
+								<h4>Further Reading</h4>
+							</div>
+							<ul>
+								<li><a href="https://cs231n.github.io/" target="_blank">CS231n: Convolutional Neural Networks for Visual Recognition</a></li>
+								<li><a href="https://www.deeplearning.ai/courses/convolutional-neural-networks/" target="_blank">DeepLearning.AI: Convolutional Neural Networks</a></li>
+								<li><a href="https://towardsdatascience.com/a-comprehensive-guide-to-convolutional-neural-networks-the-eli5-way-3bd2b1164a53" target="_blank">A Comprehensive Guide to Convolutional Neural Networks</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<!-- CTA -->
+	<div class="section cta">
+		<div class="content-wrap-20">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-12 col-md-12">
+						<div class="cta-1">
+			              	<div class="body-text">
+			                	<h3>Participate with us to shape the education of the future.</h3>
+			              	</div>
+			              	<div class="body-action">
+			                	<a href="get-involved.html" class="btn btn-secondary">GET INVOLVED</a>
+			              	</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- FOOTER SECTION -->
+	<div class="footer" data-background="images/1920/bg-map-dot.jpg">
+		<div class="content-wrap">
+			<div class="container">
+				
+				<div class="row">
+					<div class="col-sm-3 col-md-3">
+						<div class="footer-item">
+							<object data="images/logo.svg" width="100%"  height="60px" type="image/svg+xml" class="ignitecuriosity_logo">
+								<img src="images/logo.png" />
+								</object>
+						<div class="spacer-30"></div>
+						<p>Ignite Curiosity is a learning community with a focus to make STEAM cool for students of all ages. We share passion, excitement, and a love for learning with our international community.</p>
+					</div>
+				</div>
+
+				<div class="col-sm-3 col-md-3">
+					<div class="footer-item">
+						<div class="footer-title">
+							WHO WE ARE
+						</div>
+						
+						<div class="row">
+							<div class="col-sm-6 col-md-6">
+								<ul class="list">
+									<li><a href="about.html" title="About us">About us</a></li>
+									<li><a href="https://curiosityhive.org/" target="_blank" title="Community">Join the Community</a></li>
+									<li><a href="testimonials.html" title="Testimonials">Testimonials</a></li>
+									<li><a class="nav-link" target="_blank" href="https://app.powerbi.com/view?r=eyJrIjoiYmQ1ODZjYmUtMTAyMC00Mzk5LThkZmYtMzc4M2I4MWQzY2U2IiwidCI6IjJmZWJlOTBkLTg3MmUtNGUzMS1iMWVlLTc4OThhYWMwMTU5YyJ9">See Usage</a></li>
+									<li><a href="faqs.html" title="FAQs">FAQs</a></li>
+								</ul>
+							</div>
+							<div class="col-sm-6 col-md-6">
+								<ul class="list">
+									<li><a href="team.html" title="Our Team">Our Team</a></li>
+									<li><a href="#" title="Events">Events</a></li>
+									<li><a href="contact.html" title="Contact Us">Contact Us</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-sm-3 col-md-3">
+					<div class="footer-item">
+						<div class="footer-title">
+							WHERE WE WORK
+						</div>
+						<ul class="list-info">
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-map-marker"></span>
+								</div>
+								<div class="info-text">125 Frederick St<br> Marietta OH 45750</div> </li>
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-phone"></span>
+								</div>
+								<div class="info-text">929-229-2917</div>
+							</li>
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-envelope"></span>
+								</div>
+								<div class="info-text">info@ignitecuriosity.org</div>
+							</li>
+							<li>
+								<div class="info-icon">
+									<span class="fa fa-clock-o"></span>
+								</div>
+								<div class="info-text">Mon - Sat 09:00 - 17:00</div>
+							</li>
+						</ul>
+
+					</div>
+				</div>
+				
+				<div class="col-sm-3 col-md-3">
+					<div class="footer-item">
+						<div class="footer-title">
+							POWERED BY
+						</div>
+						<a href="https://taolearning.org" target="_blank">
+							<div>
+								<div class="navbar-brand">
+									<object data="images/logo_tli_dark.svg"  width="100%" height="50px" type="image/svg+xml" class="ignitecuriosity_logo">
+									<img src="images/logo_white350.png" />
+									</object>
+							 </div>
+							 </div>
+						</a>
+							<p>Tao Learning is a Non Profit Organization designed to advance education in a P-20+ Initiative.</p>
+							
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="fcopy">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-12 col-md-12">
+						<p class="ftex">Copyright 2024 &copy; <span class="color-primary">Ignite Curiosity</span>. Designed by <span class="color-primary"><a href="https://taofruit.com">Tao Fruit</a>.</span></p> 
+					</div>
+				</div>
+			</div>
+		</div>
+		
+	</div>
+	
+	<!-- JS VENDOR -->
+	<script src="js/vendor/jquery.min.js"></script>
+	<script src="js/vendor/bootstrap.min.js"></script>
+	<script src="js/vendor/owl.carousel.js"></script>
+	<script src="js/vendor/jquery.magnific-popup.min.js"></script>
+
+	<!-- SENDMAIL -->
+	<script src="js/vendor/validator.min.js"></script>
+	<script src="js/vendor/form-scripts.js"></script>
+	
+	<!-- MAIN JS -->
+	<script src="js/script.js"></script>
+
+		
+</body>
+</html>
